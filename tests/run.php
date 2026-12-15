@@ -4,6 +4,12 @@ declare(strict_types=1);
 require __DIR__.'/../vendor/autoload.php';
 require __DIR__.'/../scripts/ReadOnlyProbe.php';
 
+// Le transport cible PHP >= 8.2 : curl_close() est deprecie depuis 8.5.
+$transportSource = file_get_contents(__DIR__.'/../src/CurlTransport.php');
+if (!is_string($transportSource) || preg_match('/\\bcurl_close\\s*\\(/', $transportSource)) {
+    throw new RuntimeException('Fermeture cURL depreciee dans le transport.');
+}
+
 use Electraudio\Loxya\Client;
 use Electraudio\Loxya\HttpException;
 use Electraudio\Loxya\Factory;
