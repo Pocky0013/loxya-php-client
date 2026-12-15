@@ -65,6 +65,6 @@ Le SDK ne charge pas de fichier `.env` lui-même. Voir le [guide d'installation]
 
 ## Version et licence
 
-Les versions expérimentales sont disponibles dans [Releases](https://github.com/Pocky0013/loxya-php-client/releases). **v0.2.0** ajoute les événements et le matériel ; **v0.3.0** est la version prévue pour les référentiels, techniciens et assignations (disponible après création effective de son tag). Voir le [changelog](CHANGELOG.md) et la [procédure de publication](docs/projet/publications/PUBLICATION-GITHUB-ACTIONS.md).
+Les versions expérimentales sont disponibles dans [Releases](https://github.com/Pocky0013/loxya-php-client/releases). **v0.2.0** ajoute les événements et le matériel ; **v0.3.0** est la version prévue pour les référentiels, techniciens et assignations (disponible après création effective de son tag). **v0.3.1** est un correctif de compatibilité PHP 8.5, disponible après création effective de son tag. Voir le [changelog](CHANGELOG.md) et la [procédure de publication](docs/projet/publications/PUBLICATION-GITHUB-ACTIONS.md).
 
 Licence [PolyForm Internal Use License 1.0.0](LICENSE.md) : code source disponible mais **non open source OSI**. Utilisation et adaptation internes autorisées ; redistribution / commercialisation soumises à autorisation distincte. Copyright © 2026 Electraudio Sàrl.

@@ -6,6 +6,11 @@ Historique des évolutions du SDK PHP non officiel. Le format suit les principes
 
 - Refonte documentaire : référence PHP par méthode et guide de démarrage ; mémoire technique classée sous docs/projet/.
 
+## [0.3.1] - 2026-12-15
+
+- Correction du transport HTTPS : retrait de `curl_close()`, devenu deprecie avec PHP 8.5. La liberation du `CurlHandle` objet ne change ni les requetes, ni les delais, ni les protections TLS, ni les erreurs HTTP.
+- Ajout d'un garde de non-regression sans acces SaaS. Aucune modification de signature ou de route Loxya.
+
 ## [0.3.0] - 2026-11-15
 
 - Ajout des lectures de techniciens, rôles et assignations : `technicians()`, `technician()`, `technicianAssignments()`, `techniciansWithAssignmentsInPeriod()`, `eventAssignments()` et `roles()`.

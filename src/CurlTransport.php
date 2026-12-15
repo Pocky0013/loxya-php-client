@@ -71,7 +71,8 @@ final class CurlTransport implements Transport
         $body = curl_exec($handle);
         $status = (int)curl_getinfo($handle, CURLINFO_HTTP_CODE);
         $errorNumber = curl_errno($handle);
-        curl_close($handle);
+        // CurlHandle est un objet depuis PHP 8.0 ; aucune fermeture explicite.
+        unset($handle);
 
         if ($body === false || $errorNumber !== 0 || $status === 0) {
             // Le detail de curl_error() peut contenir des donnees de connexion.
